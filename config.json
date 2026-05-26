@@ -1,0 +1,6 @@
+{
+    "host": "localhost",
+    "user": "admin_estacio",
+    "password": "SenhaSegura123",
+    "database": "producao.db"
+}

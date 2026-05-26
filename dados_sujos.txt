@@ -1,0 +1,6 @@
+
+Relatório de acessos do sistema:
+O usuário Ana entrou em 25/05/2026 para manutenção. 
+O servidor apresentou instabilidade em 2026-05-24 de madrugada.
+Próxima auditoria agendada para 01/06/2026.
+Backup automático gerado em 2026-05-20.
